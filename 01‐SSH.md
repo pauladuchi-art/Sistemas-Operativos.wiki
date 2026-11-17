@@ -18,7 +18,8 @@ Por defecto, el paquete `openssh-server` viene preinstalado en CentOS Stream. Pa
     sudo systemctl enable --now sshd
     sudo systemctl status sshd
 
-AQUÍ VA LA IMAGEN 1 (Captura de la terminal mostrando systemctl status sshd activo)
+<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/7069803e-2e31-4811-8fc2-78cd6883ae5a" />
+
 
 ### 2. Revisión de parámetros base
 Se verifica que el servicio escuche peticiones en la interfaz de red configurada y que los parámetros de autenticación en `/etc/ssh/sshd_config` permitan el acceso controlado de usuarios administrativos autorizados (`sgualan`):
@@ -52,7 +53,7 @@ Con SELinux operando en modo *Enforcing*, el demonio `sshd` se ejecuta bajo el c
 1. **Obtención de direccionamiento IP:** Se consulta la dirección IP asignada a la interfaz de red en modo Puente del servidor (`ip a`).
 2. **Conexión desde cliente externo:** Desde **MobaXterm** en Windows, se crea una sesión SSH apuntando a la IP del servidor CentOS en el puerto 22 con el usuario `sgualan`. Se valida la autenticación exitosa y el acceso interactivo a la terminal remota.
 
-AQUÍ VA LA IMAGEN 3 (Captura de MobaXterm conectado por SSH a la terminal de CentOS)
+<img width="1245" height="959" alt="image" src="https://github.com/user-attachments/assets/40bbe8d6-e1ec-442a-b4a6-a97ac07009ee" />
 
 ### Plan de Contingencia y Troubleshooting
 
