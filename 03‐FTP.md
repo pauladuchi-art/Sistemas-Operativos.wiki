@@ -71,10 +71,11 @@ Con SELinux operando en modo *Enforcing*, el kernel restringe por defecto que `v
 
 ### Validación Operativa (QA)
 1. **Prueba de transferencia:** Desde el cliente **MobaXterm** en Windows, se abre una sesión FTP hacia la IP del servidor CentOS con el usuario `ftp_estudiante`, comprobando la subida y descarga de archivos.
-2. **Prueba de denegación de shell:** Al intentar abrir una sesión SSH con las mismas credenciales (`ftp_estudiante`), el servidor rechaza el acceso a la terminal interactiva, verificando el aislamiento de la cuenta.
+<img width="975" height="500" alt="image" src="https://github.com/user-attachments/assets/1f0248c7-1215-47fe-addb-6daf65fa3da2" />
 
-IMAGEN MOBAXTERM
-### Plan de Contingencia y Troubleshooting
+2. **Prueba de denegación de shell:** Al intentar abrir una sesión SSH con las mismas credenciales (`ftp_estudiante`), el servidor rechaza el acceso a la terminal interactiva, verificando el aislamiento de la cuenta.
+<img width="975" height="488" alt="image" src="https://github.com/user-attachments/assets/1c8c7d62-7cbc-40cf-a8ba-b4c49bbdde6d" />
+
 
 | Incidente en Producción | Causa Raíz | Resolución Técnica |
 | :--- | :--- | :--- |
