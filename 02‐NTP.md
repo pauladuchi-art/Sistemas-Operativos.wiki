@@ -3,10 +3,10 @@
 ## 01 Arquitectura y Requisitos
 Mantener la hora sincronizada en toda la infraestructura es indispensable para correlacionar registros de auditoría (*logs*) y evitar fallos en la validación de certificados de seguridad. Para esta práctica se configura **Chrony (`chronyd`)** en CentOS Stream 10 actuando como servidor horario local sobre el puerto UDP 123, permitiendo que el equipo anfitrión (Windows) sincronice su reloj directamente contra la máquina virtual mediante la red en modo Puente (*Bridge*).
 
-* **Demonio del servicio:** `chronyd` (v4.8)
-* **Puerto y protocolo:** UDP `123`
-* **Archivo de configuración:** `/etc/chrony.conf`
-* **Red autorizada:** `192.168.0.0/16`
+- **Demonio del servicio:** `chronyd` (v4.8)
+- **Puerto y protocolo:** UDP `123`
+- **Archivo de configuración:** `/etc/chrony.conf`
+- **Red autorizada:** `192.168.0.0/16`
 
 ---
 
@@ -26,6 +26,7 @@ Una vez guardados los cambios, se reinicia el demonio `chronyd` y se valida medi
     sudo systemctl status chronyd
 
 <img width="490" height="374" alt="Imagen14" src="https://github.com/user-attachments/assets/447f52cb-5aa0-41f0-a61a-c7142337a7ed" />
+
 ---
 
 ## 03 Aseguramiento Seguridad SELinux/Firewall
@@ -55,7 +56,7 @@ Bajo SELinux en modo *Enforcing*, el demonio `chronyd` opera confinado en el dom
 
 2. **Sincronización desde el cliente Windows:** Se adelanta o atrasa manualmente el reloj en el sistema anfitrión Windows y posteriormente se fuerza la sincronización apuntando a la dirección IP de CentOS, comprobando que el reloj recupera la hora exacta del servidor.
 
-<img width="975" height="1073" alt="image" src="https://github.com/user-attachments/assets/e78628fc-13cc-442b-a242-0a052a474234" />
+<img width="732" height="846" alt="Sincronizacion Windows NTP" src="https://github.com/user-attachments/assets/2e454e03-efea-4c62-90bf-0622c40e4732" />
 
 ### Plan de Contingencia y Troubleshooting
 
