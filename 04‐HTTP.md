@@ -72,9 +72,11 @@ Se autoriza el tráfico HTTP entrante en el cortafuegos del servidor y se verifi
 
 ### Validación Operativa (QA)
 1. **Verificación de respuesta HTTP:** Ejecución de `curl -I http://localhost` confirmando el código de estado `HTTP/1.1 200 OK`.
-2. **Renderizado en cliente externo:** Acceso desde el navegador web en Windows hacia `http://<IP_CENTOS>/`, comprobando la visualización correcta del texto personalizado y de la imagen `evidencia.jpg`.
+<img width="975" height="519" alt="image" src="https://github.com/user-attachments/assets/0def6f9f-7665-42ff-81ce-43877ce1c2fc" />
 
-IMAGEN FINAL DEL NAVEGADOR WEB
+2. **Renderizado en cliente externo:** Acceso desde el navegador web en Windows hacia `http://<IP_CENTOS>/`, comprobando la visualización correcta del texto personalizado y de la imagen `evidencia.jpg`.
+<img width="975" height="515" alt="image" src="https://github.com/user-attachments/assets/e5d34581-b3ed-41e6-8a13-0695139b7e0e" />
+
 
 ### Plan de Contingencia y Troubleshooting
 
